@@ -1,0 +1,12 @@
+replicaCount: 1
+image:
+  repository: saagarsvs/python-app-7
+  # This sets the pull policy for images.
+  pullPolicy: IfNotPresent
+  # Overrides the image tag whose default is the chart appVersion.
+  tag: python-app-7-dev-latest
+
+resources:
+  requests:
+    cpu: 40m
+    memory: 40M
